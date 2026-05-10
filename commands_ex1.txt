@@ -1,0 +1,21 @@
+1.	tcpdump:
+o	Open terminal.
+o	Use the command: sudo tcpdump -i eth0
+o	Stop the capture using Ctrl + C.
+o	Analyze the captured packets.
+2.	netstat:
+o	Open terminal.
+o	Use the command: netstat -a to display all connections.
+o	Use netstat -r to display the routing table.
+3.	ifconfig:
+o	Open terminal.
+o	Use the command: ifconfig to display all active network interfaces.
+o	Use ifconfig eth0 down to disable an interface.
+4.	nslookup:
+o	Open terminal.
+o	Use the command: nslookup www.google.com
+o	Observe the IP address returned by the DNS server.
+5.	traceroute:
+o	Open terminal.
+o	Use the command: traceroute www.google.com
+o	Observe the hops taken to reach the destination.

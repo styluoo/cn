@@ -1,0 +1,24 @@
+Step 1: Open Wireshark
+•	Launch Wireshark as administrator/root.
+Step 2: Select a Network Interface
+•	Choose the correct interface (e.g., your Wi-Fi or Ethernet card).
+•	Click Start Capturing (blue fin icon).
+Step 3: Generate Network Traffic
+•	Open a browser and visit http://httpforever.com/ or run ping 8.8.8.8 in CMD/Terminal.
+Step 4: Stop the Capture
+•	Click the red square icon after a few seconds of activity.
+
+Step 5: Apply Filters
+Use filters in the top bar to isolate protocols:
+•	icmp – For ping packets
+•	http – For web traffic
+•	tcp.port == 80 – HTTP over TCP
+•	ip.addr == Filter by IP address
+Step 6: Analyze Packets
+•	Click a packet → Expand the sections:
+o	Ethernet: MAC addresses
+o	IP: Source/Destination IPs
+o	TCP/UDP: Ports, flags
+o	HTTP/DNS: URL, query, response
+Step 7: Save the Capture
+•	File → Save As → .pcapng file for later analysis or sharing.
